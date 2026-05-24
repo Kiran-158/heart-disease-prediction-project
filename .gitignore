@@ -1,10 +1,6 @@
-King@DESKTOP-M3CB716 MINGW64 /d/heart-disease-prediction (main)
-$ git pull origin main --allow-unrelated-histories
-From https://github.com/Kiran-158/heart-disease-prediction-project
- * branch            main       -> FETCH_HEAD
-error: Your local changes to the following files would be overwritten by merge:
-        README.md
-Please commit your changes or stash them before you merge.
-Aborting
-Merge with strategy ort failed.
-(.venv) 
+__pycache__/
+*.pyc
+venv/
+.env
+.idea/
+.vscode/
